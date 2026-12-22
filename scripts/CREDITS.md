@@ -1,0 +1,2 @@
+- `glyphs.json`: outlines from [Epilogue](https://github.com/Etcetera-Type-Co/Epilogue) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), both under the SIL Open Font License 1.1.
+- `kotlin.svg`, `c-sharp.svg`, `unity.svg`, `flutter.svg`: from [gilbarbara/logos](https://github.com/gilbarbara/logos), CC0 1.0. The logos are trademarks of their owners.

@@ -1,0 +1,37 @@
+name: Redraw activity
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Draw from the public contribution calendar
+        run: node scripts/render.mjs activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+      - name: Publish to the output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mv dist "$RUNNER_TEMP/dist"
+          git switch --orphan output
+          mv "$RUNNER_TEMP"/dist/* .
+          git add ./*.svg
+          git commit -m "Redraw activity"
+          git push --force origin output
