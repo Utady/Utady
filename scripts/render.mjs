@@ -259,7 +259,7 @@ function activity({ total, days }, narrow) {
   body += bars;
   const bx = L + (best + 0.5) * pitch, peak = `${max} on ${nice(win[best].date)}`;
   // Beside the bar, so the player standing on it never covers the label.
-  const left = bx > (L + R) / 2, off = narrow ? 18 : 24;
+  const left = bx > (L + R) / 2, off = narrow ? 28 : 36;
   body += text(peak, left ? bx - off : bx + off, base - plot - 6, fs2, { font: 'mono', fill: t.ink, anchor: left ? 'end' : 'start' });
 
   // The player runs the skyline.

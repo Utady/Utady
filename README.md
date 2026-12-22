@@ -8,9 +8,9 @@
 </a>
 
 <p>
-  <a href="https://utady.ir"><img src="assets/button-site.svg" height="44" alt="utady.ir"></a>
-  <a href="mailto:mohammadehsani.dev@gmail.com"><img src="assets/button-email.svg" height="44" alt="Email"></a>
-  <a href="https://t.me/utadi"><img src="assets/button-telegram.svg" height="44" alt="Telegram"></a>
+  <a href="https://utady.ir"><img src="assets/button-site.svg" height="40" alt="utady.ir"></a>
+  <a href="mailto:mohammadehsani.dev@gmail.com"><img src="assets/button-email.svg" height="40" alt="Email"></a>
+  <a href="https://t.me/utadi"><img src="assets/button-telegram.svg" height="40" alt="Telegram"></a>
 </p>
 
 I build games in Unity with C#, and mobile apps with Kotlin and Flutter.
