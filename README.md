@@ -32,30 +32,3 @@ I build games in Unity with C#, and mobile apps with Kotlin and Flutter.
 </picture>
 
 Most of this work is in private repositories, so you see the counts and not the projects. The chart redraws itself every day.
-
-## Games
-
-Four games built in Unity. Each link downloads an APK for Android.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://drive.google.com/file/d/1l6KS6x6i6g5NJKQncxhmZsrR9eQXKKoR/view?usp=sharing"><img src="assets/games/knockout.webp" width="100%" alt="KnockOut main menu with two fighters"></a>
-      <br><b>KnockOut</b><br>A street-fighting tournament.<br><a href="https://drive.google.com/file/d/1l6KS6x6i6g5NJKQncxhmZsrR9eQXKKoR/view?usp=sharing">Download APK</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://drive.google.com/file/d/1QBmvbOqirCqD__q97XBGRAMCXjEJTQ5V/view?usp=sharing"><img src="assets/games/angrybirds.webp" width="100%" alt="AngryBirds main menu"></a>
-      <br><b>AngryBirds</b><br>A slingshot physics game.<br><a href="https://drive.google.com/file/d/1QBmvbOqirCqD__q97XBGRAMCXjEJTQ5V/view?usp=sharing">Download APK</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://drive.google.com/file/d/11NVNxTWyvv1ws9Pyf0xmuVAcPyLgMIPC/view?usp=sharing"><img src="assets/games/subwayrunner.webp" width="100%" alt="SubwayRunner gameplay on a city street"></a>
-      <br><b>SubwayRunner</b><br>An endless runner through city traffic.<br><a href="https://drive.google.com/file/d/11NVNxTWyvv1ws9Pyf0xmuVAcPyLgMIPC/view?usp=sharing">Download APK</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://drive.google.com/file/d/11paQqOG8kcJup6PlUFULzEOUlms5DQ4y/view?usp=sharing"><img src="assets/games/summitrush.webp" width="100%" alt="SummitRush gameplay on a snowy hill"></a>
-      <br><b>SummitRush</b><br>A hill-climb driving game.<br><a href="https://drive.google.com/file/d/11paQqOG8kcJup6PlUFULzEOUlms5DQ4y/view?usp=sharing">Download APK</a>
-    </td>
-  </tr>
-</table>
